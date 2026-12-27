@@ -7,11 +7,11 @@
     "x_ma"
   ],
   "coef": {
-    "x_vix": 0.6936721540891394,
-    "x_har": 0.5716088382091588,
-    "x_ma": -2.337415046193679
+    "x_vix": 0.6936721357152723,
+    "x_har": 0.5716119913932507,
+    "x_ma": -2.3374124581097266
   },
-  "intercept": -0.9141248700472518,
+  "intercept": -0.9141239122227193,
   "clim": 0.17126644312612846,
   "refit_date": "2024-08-30",
   "train_start": "1993-10-14",
@@ -30,8 +30,8 @@
     "n_iter": 20,
     "purge": 20,
     "train_start_rule": "1993-10-14",
-    "data_sha256": "14738b4ad1b26309356767a74f3362c6a79890fbbc02a4f4316d7833a0314db4",
-    "hard_cut_data_sha256": "14738b4ad1b26309356767a74f3362c6a79890fbbc02a4f4316d7833a0314db4",
+    "data_sha256": "a9d15ae8d6c935d15820ca399e891579390c1852f64ffaa39715fe25dfbe2845",
+    "hard_cut_data_sha256": "a9d15ae8d6c935d15820ca399e891579390c1852f64ffaa39715fe25dfbe2845",
     "end": "2024-08-30",
     "live_mode": "pre_holdout_hard_cut",
     "acceptance_rule": "amended",
@@ -40,9 +40,9 @@
       "24",
       "18"
     ],
-    "git_sha": "e81158f177bef69ccf522313a760055df7e8bf10",
+    "git_sha": "fff7b6fa7f6dc07035af80a23e18d280186d1233",
     "first_refit": "2003-01-02",
     "determinism_status": "data_changed"
   },
-  "created_at_utc": "2026-12-20T17:43:10Z"
+  "created_at_utc": "2026-12-27T18:30:32Z"
 }
